@@ -36,13 +36,14 @@ console.log(identity(true));// true
 TypeScript will correctly infer the return type.
 Benefits of Generics
 1. Code Reusability
-A function can take a lot of data types.
+    A function can take a lot of data types.
 2. Strong Type Safety
-Any does not have any type information. Generics do .
+    Any does not have any type information. Generics do .
 3. Tidier code 
-Developers do not duplicate logic.
+    Developers do not duplicate logic.
 4. Improved scalability
-Big projects are more extensible, more maintainable.
+    Big projects are more extensible, more maintainable.
+
 Arrays - General
 Generics are useful particularly when dealing with arrays.
 
